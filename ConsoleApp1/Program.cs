@@ -1,0 +1,11 @@
+﻿using ClassLibrary1;
+using System;
+Class1 calc = new Class1();
+double i = calc.Plus(2, 5);
+double d = calc.Minus(2, 5);
+double a = calc.Divide(2, 5);
+double v = calc.Multiply(2, 5);
+Console.WriteLine(i);
+Console.WriteLine(d);       
+Console.WriteLine(a);
+Console.WriteLine(v);
